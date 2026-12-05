@@ -1,7 +1,7 @@
 {
-  "name": "Fungiterra Préstamos",
-  "short_name": "Préstamos",
-  "description": "Préstamos de Fungiterra",
+  "name": "Fungiterra Finanzas",
+  "short_name": "Finanzas",
+  "description": "Finanzas de Fungiterra",
   "start_url": "./index.html",
   "display": "standalone",
   "orientation": "portrait-primary",
